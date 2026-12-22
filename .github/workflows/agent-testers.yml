@@ -197,7 +197,7 @@ jobs:
   build-ios:
     needs: plan
     if: needs.plan.outputs.ios != '[]'
-    runs-on: macos-26   # Xcode 27: Expo SDK 58 does not compile on 26.x
+    runs-on: xcode-27   # Expo SDK 58 does not compile on Xcode 26.x
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -214,7 +214,7 @@ jobs:
       - uses: actions/setup-java@v4   # Kotlin Multiplatform builds call Gradle from Xcode
         with: { distribution: temurin, java-version: "17" }
       - name: Latest Xcode
-        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_27.2*.app 2>/dev/null | head -1 || true)" || sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
       - name: Toolchain versions
         run: ls -d /Applications/Xcode_*.app; xcodebuild -version; node -v; pod --version
       - uses: actions/cache@v4
@@ -415,7 +415,7 @@ jobs:
 
   ios:
     needs: [plan, build-ios]
-    runs-on: macos-26   # Xcode 27: Expo SDK 58 does not compile on 26.x
+    runs-on: xcode-27   # Expo SDK 58 does not compile on Xcode 26.x
     timeout-minutes: 120
     strategy:
       fail-fast: false
@@ -433,7 +433,7 @@ jobs:
           openssl enc -d -aes-256-cbc -pbkdf2 -in app-ios.tgz.enc -out app-ios.tgz -pass env:ARTIFACT_PASSPHRASE
           mkdir -p app && tar xzf app-ios.tgz -C app
       - name: Latest Xcode
-        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_27.2*.app 2>/dev/null | head -1 || true)" || sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
       - name: Tools (AXe, Pillow, Claude Code)
         run: |
           brew install -q cameroncooke/axe/axe
