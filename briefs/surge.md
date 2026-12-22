@@ -39,6 +39,11 @@ on an iOS Simulator where the app is installed and open.
 9. Accessibility: when `screen.py` ends with an `accessibility check` line, look at those
    controls. Report each kind once: minor, unless it stops a task.
 10. Colour: report anything green.
+11. Language: the app ships in English only, so English text on a phone set to another
+    language is expected: report it once, as minor. Do report: dates or numbers that read
+    wrong for your locale or mix formats, layouts broken or mirrored badly under your
+    language (right to left for Arabic), and names in your script that are refused, cut,
+    or shown as boxes or question marks.
 
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).

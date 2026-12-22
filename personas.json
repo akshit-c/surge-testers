@@ -454,5 +454,56 @@
       "theme": "dark",
       "reduce_motion": true
     }
+  },
+  {
+    "id": "rafael",
+    "platform": "ios",
+    "profile": "Personal trainer, 30, reads Portuguese, types his name with accents (João).",
+    "goal": "Finish onboarding with an accented name, log a session and read the summary.",
+    "locale": "pt-BR",
+    "geo": [
+      -23.5505,
+      -46.6333
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "elif",
+    "platform": "ios",
+    "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
+    "goal": "Enter a Turkish name (İpek Şahin Güğüş) and odd input in every text field, then log a set.",
+    "locale": "tr-TR",
+    "geo": [
+      41.0082,
+      28.9784
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "dmitri",
+    "platform": "ios",
+    "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
+    "goal": "Go through every settings screen in Profile and check every label fits.",
+    "locale": "ru-RU",
+    "geo": [
+      55.7558,
+      37.6173
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
   }
 ]
