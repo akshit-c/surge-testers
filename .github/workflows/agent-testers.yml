@@ -197,7 +197,7 @@ jobs:
   build-ios:
     needs: plan
     if: needs.plan.outputs.ios != '[]'
-    runs-on: macos-15
+    runs-on: macos-26   # Xcode 27: Expo SDK 58 does not compile on 26.x
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -415,7 +415,7 @@ jobs:
 
   ios:
     needs: [plan, build-ios]
-    runs-on: macos-15
+    runs-on: macos-26   # Xcode 27: Expo SDK 58 does not compile on 26.x
     timeout-minutes: 120
     strategy:
       fail-fast: false
