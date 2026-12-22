@@ -505,5 +505,39 @@
       "text_size": "large",
       "theme": "dark"
     }
+  },
+  {
+    "id": "aarav",
+    "platform": "ios",
+    "profile": "Shop owner, 44, reads Hindi, careful with every button, types his name in Devanagari.",
+    "goal": "Understand what the app is for and finish onboarding with the name अर्जुन शर्मा.",
+    "locale": "hi-IN",
+    "geo": [
+      28.6139,
+      77.209
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "kai",
+    "platform": "ios",
+    "profile": "Product designer, 32, uses an iPhone Duo, opens and folds it mid-task.",
+    "goal": "Use the Card, the Arena and Log Set on the unfolded screen, and report anything stretched, letterboxed or squeezed. Say in the report which device the Simulator actually is.",
+    "locale": "en-US",
+    "geo": [
+      37.7749,
+      -122.4194
+    ],
+    "device": {
+      "simulator": "iPhone Duo",
+      "ios": 27,
+      "text_size": "large",
+      "theme": "dark"
+    }
   }
 ]
